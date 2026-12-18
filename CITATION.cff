@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this software or experimental protocol, please cite it using the metadata below."
+title: "Verified Semantic Counterfactual Explanations for Visual Recognition"
+type: software
+version: "0.1.0"
+date-released: "2026-12-18"
+license: MIT
+repository-code: "https://github.com/shikharrsrivastava/verified-semantic-counterfactuals"
+authors:
+  - family-names: Srivastava
+    given-names: Shikhar
+  - family-names: Agarwal
+    given-names: Ankit
+keywords:
+  - counterfactual-explanations
+  - explainable-ai
+  - computer-vision
+  - diffusion-models
+  - bayesian-inference
+  - reproducibility

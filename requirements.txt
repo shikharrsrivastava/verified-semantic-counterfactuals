@@ -1,0 +1,13 @@
+# Core CPU reproduction & protocol verification
+numpy>=1.24
+pillow>=10.0
+pytest>=8.0
+
+# Optional GPU inference (Colab / Kaggle T4)
+# Uncomment or install via `pip install -e ".[gpu]"`
+# torch>=2.1
+# torchvision>=0.16
+# diffusers>=0.27
+# transformers>=4.38
+# accelerate>=0.27
+# safetensors>=0.4

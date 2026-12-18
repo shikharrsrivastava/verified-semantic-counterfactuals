@@ -1,0 +1,41 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "vscfe"
+version = "0.1.0"
+description = "Budget-aware verification and sequential allocation for semantic counterfactual explanations on CUB-200-2011."
+readme = "README.md"
+license = {text = "MIT"}
+authors = [
+    {name = "Shikhar Srivastava"},
+    {name = "Ankit Agarwal"},
+]
+requires-python = ">=3.10"
+dependencies = [
+    "numpy>=1.24",
+    "pillow>=10.0",
+]
+
+[project.optional-dependencies]
+gpu = [
+    "torch>=2.1",
+    "torchvision>=0.16",
+    "diffusers>=0.27",
+    "transformers>=4.38",
+    "accelerate>=0.27",
+    "safetensors>=0.4",
+]
+dev = [
+    "pytest>=8.0",
+]
+
+[project.urls]
+Repository = "https://github.com/shikharrsrivastava/verified-semantic-counterfactuals"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

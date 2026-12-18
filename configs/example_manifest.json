@@ -1,0 +1,14 @@
+[
+  {
+    "source_id": 605,
+    "source_class_idx": 11,
+    "target_class_idx": 41,
+    "image_path": "artifacts/preliminary/image605_original.png",
+    "mask_path": "artifacts/preliminary/image605_mask.png",
+    "recipe_id": "breast_yellow_to_red",
+    "part_name": "breast",
+    "source_colour": "yellow",
+    "target_colour": "red",
+    "protected_pattern": "solid"
+  }
+]
