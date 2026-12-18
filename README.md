@@ -112,7 +112,11 @@ The preliminary results below are reproduced **offline** from saved artifacts in
 
 ## 6. Installation
 
+Clone the `shikhar` branch (where active implementation resides prior to merging into `main`) and install CPU dependencies:
+
 ```bash
+git clone -b shikhar https://github.com/shikharrsrivastava/verified-semantic-counterfactuals.git
+cd verified-semantic-counterfactuals
 python3 -m venv .venv
 source .venv/bin/activate
 pip install --upgrade pip
@@ -244,7 +248,7 @@ python scripts/run_benchmark.py --help
 ## 14. Reproducibility and Licensing Notice
 
 * **Code License:** Original source code, scripts, notebooks, and configuration files in this repository are licensed under the [MIT License](LICENSE).
-* **Dataset & Derivative Image Artifacts:** Images in `artifacts/preliminary/` (`image605_original.png`, `image8855_label_check.jpg`, and diffusion edits `image605_seed_*.png`) originate from **CUB-200-2011** (Wah et al., 2011). CUB-200-2011 images are distributed for non-commercial research/educational use and originate from third-party photographs (e.g., Flickr) whose redistribution terms are not covered by the MIT License. Because blanket public redistribution rights for CUB photographs and their derivatives have not been established, **this repository is kept private**; raw images and derivatives should be excluded or rebuilt from a user-supplied `--cub-root` before any public release.
+* **Dataset & Derivative Image Artifacts:** Images in `artifacts/preliminary/` (`image605_original.png`, `image8855_label_check.jpg`, and diffusion edits `image605_seed_*.png`) originate from **CUB-200-2011** (Wah et al., 2011). CUB-200-2011 images are distributed for non-commercial research and educational use and originate from third-party photographs (e.g., Flickr) whose redistribution terms are not covered by the MIT License. Although this repository is currently **public** for supervisor and team review, these dataset images remain subject to their original CUB-200-2011 non-commercial research terms rather than MIT; for archival public distribution, raw images and derivatives can be excluded and rebuilt locally from a user-supplied `--cub-root`.
 * **Pretrained Models:** No model weights are bundled in Git. `stable-diffusion-v1-5/stable-diffusion-inpainting` is subject to the CreativeML Open RAIL-M license, and `anonauthors/cub200-timm-resnet50` remains subject to its upstream repository terms.
 
 ---
