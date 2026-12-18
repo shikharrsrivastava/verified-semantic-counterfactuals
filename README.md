@@ -6,8 +6,17 @@
 * **Supervisors:** Dr. Chloé Hiba Alqasir & Prof. Srinivasa K G
 * **Scope:** Four-month research project on CUB-200-2011
 
-## Branch Structure
+This repository contains the experimental codebase for evaluating whether reserving diffusion generation calls for independent repeatability checks and matched preservation controls improves the held-out reliability of semantic counterfactual explanations under a fixed compute budget. Active development takes place on separate individual branches (`shikhar` and `ankit`) for review before merging milestones into `main`.
 
-* `main` — Shared integration branch (pull requests merge here).
-* `shikhar` — Shikhar Srivastava's active development branch (preliminary CUB reproduction, Bayesian sequential allocation framework, and CPU test suite).
-* `ankit` — Ankit Agarwal's active development branch.
+## Branches & Getting Started
+
+* **[`shikhar`](https://github.com/shikharrsrivastava/verified-semantic-counterfactuals/tree/shikhar)** — Shikhar Srivastava's active branch (offline preliminary CUB-200-2011 reproduction, equal-budget & Bayesian sequential allocation policies, shared audit, GPU runners, and CPU test suite).
+* **[`ankit`](https://github.com/shikharrsrivastava/verified-semantic-counterfactuals/tree/ankit)** — Ankit Agarwal's active development branch.
+* **[`main`](https://github.com/shikharrsrivastava/verified-semantic-counterfactuals)** — Shared integration branch.
+
+To clone and inspect the active implementation directly:
+
+```bash
+git clone -b shikhar https://github.com/shikharrsrivastava/verified-semantic-counterfactuals.git
+cd verified-semantic-counterfactuals
+```
